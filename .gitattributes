@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.blend binary
+*.bytes binary
+*.ico binary
+*.mp4 binary
+*.png binary
+*.ttf binary
